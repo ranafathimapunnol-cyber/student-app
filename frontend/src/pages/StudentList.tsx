@@ -54,7 +54,7 @@ const StudentList = () => {
 
 
   if (loading) {
-    return <h2>Loading students...</h2>;
+    return <h2>Loading students.....</h2>;
   }
 
 
